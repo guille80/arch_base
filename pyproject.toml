@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -11,9 +11,25 @@ authors = [
 ]
 readme = "README.md"
 license = { text = "MIT" }
+keywords = ["federated", "learning", "simulafed"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
 requires-python = ">=3.9"
 dependencies = [
     "pytest>=7.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "flake8"
+]
+docs = [
+    "sphinx",
+    "myst-parser"
 ]
 
 [tool.setuptools.packages.find]
